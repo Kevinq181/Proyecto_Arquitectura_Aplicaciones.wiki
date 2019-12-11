@@ -65,3 +65,24 @@ Entradas |
 Proceso | La empresa podrá acceder a la configuración de precios, allí se encuentra la administración de los datos relacionados al precio y a las politicas de descuentos y promociones, para modificar estas opciones se proporcionaran los datos necesarios
 Salidas | Modificación de datos relacionados al precio
 Prioridad | Alta
+
+## 3. Módulo de gestión del cobro
+### 3.1 FR-008 Reservar espacios de parqueo
+Id. Requerimiento | _FR-004_
+------------ | -------------
+Descripción | Las empresas necesitan registrarse para ser parte de la iniciativa
+Entradas | Dirección, número de parqueos, información de servicios adicionales (opcional)
+Proceso | La empresa a través del portal web podrá registrarse para formar parte del sistema proporcionando datos como la dirección, número de parqueos, o información de servicios adicionales 
+Salidas | Registro de parqueadero
+Prioridad | Media
+
+### 3.2 FR-009 Reservar espacios de parqueo
+Id. Requerimiento | _FR-009_
+------------ | -------------
+Descripción | Las empresas necesitan registrarse para ser parte de la iniciativa
+Entradas | Dirección, número de parqueos, información de servicios adicionales (opcional)
+Proceso | La empresa a través del portal web podrá registrarse para formar parte del sistema proporcionando datos como la dirección, número de parqueos, o información de servicios adicionales 
+Salidas | Registro de parqueadero
+Prioridad | Media
+
+
