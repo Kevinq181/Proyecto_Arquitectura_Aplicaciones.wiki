@@ -19,7 +19,7 @@ Proceso | El usuario a través del portal web podrá solicitar información del 
 Salidas | Información relacionada al tiempo de saturación del parqueadero
 Prioridad | Media
 
-### 1.3 FR-003 Consultar tiempo aproximado de saturación de parqueadero
+### 1.3 FR-003 Consultar tiempo aproximado de liberación de espacios de parqueo
 
 Id. Requerimiento | _FR-003_
 ------------ | -------------
