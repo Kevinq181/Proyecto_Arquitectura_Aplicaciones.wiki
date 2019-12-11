@@ -3,12 +3,34 @@
 
 Id. Requerimiento | _FR-001_
 ------------ | -------------
-Descripción | El usuario podrá realizar una consulta la cual informará al conductor sobre los parqueaderos que tienen espacios disponibles, de tal manera que pueda conocer con anticipación el sitio en donde podría encontrar un espacio para aparcar
+Descripción | El sistema debe permitir realizar una consulta la cual informará al usuario sobre los parqueaderos que tienen espacios disponibles, de tal manera que pueda conocer con anticipación el sitio en donde podría encontrar un espacio para aparcar
 Entradas | Solicitud de consulta de información
-Proceso | El usuario a través del portal web o de la aplicación móvil podrá solicitar información de los espacios disponibles en parqueaderos cercanos 
-Salidas | Información de espacios disponibles, tiempo en minutos en el que el parqueadero seleccionado se queda sin espacios disponibles, tiempo en minutos en los que generalmente se liberan espacios de parqueo
+Proceso | El usuario a través del portal web podrá solicitar información de los espacios disponibles en parqueaderos cercanos
+Salidas | Información de espacios disponibles
 Prioridad | Alta
-Dependencias | Por definir
+
+### 1.2 FR-002 Consultar tiempo aproximado de saturación de parqueadero
+
+Id. Requerimiento | _FR-002_
+------------ | -------------
+Descripción | El sistema debe permitir realizar consultas sobre el tiempo aproximado en minutos en que el parqueadero seleccionado se queda sin espacios disponibles.
+Entradas | Solicitud de consulta de información
+Proceso | El usuario a través del portal web podrá solicitar información del tiempo en minutos en que el parqueadero tarda hasta quedarse sin espacios disponibles.
+Salidas | Información relacionada al tiempo de saturación del parqueadero
+Prioridad | Media
+
+### 1.3 FR-003 Consultar tiempo aproximado de saturación de parqueadero
+
+Id. Requerimiento | _FR-003_
+------------ | -------------
+Descripción | El sistema debe permitir realizar consultas sobre el tiempo aproximado en minutos en que el parqueadero seleccionado se queda sin espacios disponibles.
+Entradas | Solicitud de consulta de información
+Proceso | El usuario a través del portal web podrá solicitar información del tiempo en minutos en que el parqueadero tarda hasta quedarse sin espacios disponibles.
+Salidas | Información relacionada al tiempo de saturación del parqueadero
+Prioridad | Media
+
+
+tiempo en minutos en los que generalmente se liberan espacios de parqueo
 
 ## 2. Módulo de gestión de parqueaderos
 ### 2.1 FR-002 Registrar parqueadero
