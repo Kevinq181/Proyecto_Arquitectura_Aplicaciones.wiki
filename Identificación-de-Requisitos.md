@@ -131,3 +131,10 @@ Entradas | Forma de pago, datos del tiempo de uso del espacio de parqueadero, po
 Proceso | El administrador del parqueadero debe seleccionar la forma de pago que utilizará el conductor, además dependiendo el parqueadero se podrá aplicar algún descuento o promoción de acuerdo con las políticas establecidas  
 Salidas | Registro de los datos de uso del espacio del parqueadero, actualización de saldo de tarjeta virtual (en pagos mediante tarjeta de socio) 
 Prioridad | Alta
+
+
+## DIAGRAMA DE CASOS DE USO
+
+![Image of use cases](https://i.imgur.com/vrpBXzx.jpg)
+
+
