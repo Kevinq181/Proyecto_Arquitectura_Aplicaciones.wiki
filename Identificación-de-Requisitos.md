@@ -36,7 +36,7 @@ tiempo en minutos en los que generalmente se liberan espacios de parqueo
 ### 2.1 FR-002 Registrar parqueadero
 Id. Requerimiento | _FR-002_
 ------------ | -------------
-Descripción | Las empresas necesitan registrarse para ser parte de la iniciativa
+Descripción | El sistema permitirá a las empresas (parqueaderos) registrarse para ser parte de la iniciativa
 Entradas | Dirección, número de parqueos, información de servicios adicionales (opcional)
 Proceso | La empresa a través del portal web podrá registrarse para formar parte del sistema proporcionando datos como la dirección, número de parqueos, o información de servicios adicionales 
 Salidas | Registro de parqueadero
