@@ -29,6 +29,15 @@ Proceso | El usuario a través del portal web podrá solicitar información del 
 Salidas | Información relacionada al tiempo en que generalmente se liberan los espacios del parqueadero seleccionado
 Prioridad | Media
 
+### 3.2 FR-004 Reservar espacios de parqueo
+Id. Requerimiento | _FR-004_
+------------ | -------------
+Descripción | El sistema debe permitir realizar reservas de parqueos, 
+Entradas | Dirección, número de parqueos, información de servicios adicionales (opcional)
+Proceso | La empresa a través del portal web podrá registrarse para formar parte del sistema proporcionando datos como la dirección, número de parqueos, o información de servicios adicionales 
+Salidas | Registro de parqueadero
+Prioridad | Media
+
 ## 2. Módulo de gestión de parqueaderos
 ### 2.1 FR-004 Registrar parqueadero
 Id. Requerimiento | _FR-004_
@@ -76,13 +85,6 @@ Proceso | La empresa a través del portal web podrá registrarse para formar par
 Salidas | Registro de parqueadero
 Prioridad | Media
 
-### 3.2 FR-009 Reservar espacios de parqueo
-Id. Requerimiento | _FR-009_
------------- | -------------
-Descripción | Las empresas necesitan registrarse para ser parte de la iniciativa
-Entradas | Dirección, número de parqueos, información de servicios adicionales (opcional)
-Proceso | La empresa a través del portal web podrá registrarse para formar parte del sistema proporcionando datos como la dirección, número de parqueos, o información de servicios adicionales 
-Salidas | Registro de parqueadero
-Prioridad | Media
+
 
 
