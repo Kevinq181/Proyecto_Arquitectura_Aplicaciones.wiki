@@ -106,9 +106,9 @@ Prioridad | Media
 
 Id. Requerimiento | _FR-011_ 
 ------------ | ------------- 
-Descripción | El sistema debe permitir a los clientes adquirir una tarjeta de socio recargable, que le permitirá, reservar y pagar el estacionamiento en los parqueaderos  
+Descripción | El sistema debe permitir a los conductores adquirir una tarjeta de socio recargable, que le permitirá, reservar y pagar el estacionamiento en los parqueaderos  
 Entradas | Solicitud de adquisición de tarjeta virtual de socio 
-Proceso | El conductor podrá adquirir una tarjeta virtual de socio 
+Proceso | El conductor podrá adquirir una tarjeta virtual de socio con la solicitud al sistema para generarla con un identificador único, que servirá al conductor que porte la tarjeta virtual
 Salidas | Identificador de la tarjeta virtual de socio  
 Prioridad | Media  
 
