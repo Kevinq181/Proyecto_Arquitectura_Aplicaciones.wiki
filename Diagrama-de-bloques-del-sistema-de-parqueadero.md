@@ -1,1 +1,1 @@
-![Image of use cases](https://i.imgur.com/8xbMjX9.jpg)
+![Image of use cases](https://i.imgur.com/6xKEENf.jpg)
