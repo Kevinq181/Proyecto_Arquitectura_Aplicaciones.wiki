@@ -135,6 +135,6 @@ Prioridad | Alta
 
 ## DIAGRAMA DE CASOS DE USO
 
-![Image of use cases](https://i.imgur.com/vrpBXzx.jpg)
+![Image of use cases](https://i.imgur.com/o9a7PXR.png)
 
 
