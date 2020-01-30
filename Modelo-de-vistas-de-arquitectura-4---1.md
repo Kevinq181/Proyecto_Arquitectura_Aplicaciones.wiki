@@ -1,6 +1,6 @@
 ## Vista Lógica
 
-## Diagrama de Clases
+### Diagrama de Clases
 ![diagrama_clases](https://i.imgur.com/ANceGr6.png)
 
 ## Vista de Despliegue
